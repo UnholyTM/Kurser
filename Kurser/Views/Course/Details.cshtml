@@ -1,0 +1,13 @@
+﻿@model ModelCourse
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h2>Kursusdetaljer</h2>
+
+<p><strong>Titel:</strong> @Model.Title</p>
+<p><strong>Underviser:</strong> @Model.Teacher</p>
+<p><strong>Varighed:</strong> @Model.DurationInWeeks uger</p>
+<p><strong>Beskrivelse:</strong> @Model.Description</p>
+
+<a asp-action="Index">Tilbage til oversigt</a>

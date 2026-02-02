@@ -1,0 +1,38 @@
+﻿@model IEnumerable<ModelCourse>
+
+<!--(at)model Kurser.Views.Course.IndexModel-->
+@{
+    ViewData["Title"] = "Courses";
+}
+
+
+<h2>Kurser</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Titel</th>
+            <th>Underviser</th>
+            <th>Varighed</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var course in Model)
+{
+        <tr>
+            <td>@course.Title</td>
+            <td>@course.Teacher</td>
+            <td>@course.DurationInWeeks uger</td>
+            <td>
+                <a asp-action="Details" asp-route-id="@course.Id">
+                    Detaljer
+                </a>
+                <a asp-action="" asp-route-itemid="">
+                    Delete
+                </a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
